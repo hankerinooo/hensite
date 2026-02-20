@@ -28,7 +28,7 @@ export async function getStaticPaths() {
   if (isDev) {
     return {
       paths: [],
-      fallback: true
+      fallback: false
     }
   }
 
@@ -40,8 +40,8 @@ export async function getStaticPaths() {
         pageId
       }
     })),
-    // paths: [],
-    fallback: true
+    // fallback must be false for static export (GitHub Pages)
+    fallback: false
   }
 
   console.log(staticPaths.paths)

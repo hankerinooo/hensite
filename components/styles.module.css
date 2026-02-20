@@ -49,17 +49,21 @@
   width: 100%;
   max-width: 1100px;
   margin: auto auto 0;
-  padding: 8px;
+  padding: 16px 8px;
 
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
+
+  border-top: 1px solid var(--fg-color-0);
 }
 
 .copyright {
   font-size: 80%;
   padding: 0.5em;
+  color: var(--fg-color-3);
+  letter-spacing: 0.01em;
 }
 
 .settings,
@@ -88,11 +92,11 @@
 }
 
 .toggleDarkMode:hover {
-  color: #2795e9;
+  color: #2563eb;
 }
 
 .twitter:hover {
-  color: #2795e9;
+  color: #1d9bf0;
 }
 
 .mastodon:hover {
@@ -104,7 +108,7 @@
 }
 
 .github:hover {
-  color: #c9510c;
+  color: #333333;
 }
 
 .youtube:hover {
@@ -112,11 +116,15 @@
 }
 
 .linkedin:hover {
-  color: #0077b5;
+  color: #0a66c2;
+}
+
+.dribbble:hover {
+  color: #ea4c89;
 }
 
 .newsletter:hover {
-  color: #777777;
+  color: #2563eb;
 }
 
 .comments {
