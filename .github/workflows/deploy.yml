@@ -28,8 +28,7 @@ jobs:
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
-        with:
-          version: 10
+        # version is read automatically from packageManager in package.json
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -46,6 +45,10 @@ jobs:
         # in your GitHub repo Settings → Secrets → Actions, then uncomment:
         # env:
         #   NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+
+      - name: Add .nojekyll
+        # Prevents GitHub Pages from ignoring the _next/ folder (JS/CSS assets)
+        run: touch out/.nojekyll
 
       - name: Upload build output
         uses: actions/upload-pages-artifact@v3

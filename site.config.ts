@@ -34,8 +34,8 @@ export default siteConfig({
   defaultPageCover: null,
   defaultPageCoverPosition: 0.5,
 
-  // whether or not to enable support for LQIP preview images (optional)
-  isPreviewImageSupportEnabled: true,
+  // Disabled for now to keep the build fast and simple
+  isPreviewImageSupportEnabled: false,
 
   isRedisEnabled: false,
 
