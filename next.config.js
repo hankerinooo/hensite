@@ -12,6 +12,11 @@ export default withBundleAnalyzer({
   // Static export for GitHub Pages hosting
   output: 'export',
 
+  // Required for GitHub Pages: the site lives at /hensite not /
+  // Remove these two lines if you switch to a custom domain (e.g. henrydavis.design)
+  basePath: '/hensite',
+  assetPrefix: '/hensite',
+
   staticPageGenerationTimeout: 300,
 
   images: {

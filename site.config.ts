@@ -12,9 +12,9 @@ export default siteConfig({
 
   // basic site info (required)
   name: 'Henry Davis — UX Designer',
-  // ✏️ Update this to match your GitHub Pages URL or custom domain
-  // e.g. 'yourusername.github.io' or 'henrydavis.design'
-  domain: 'henryportfolio.github.io',
+  // Your live URL — GitHub Pages serves this at hankerinooo.github.io/hensite
+  // If you ever add a custom domain, update this to match
+  domain: 'hankerinooo.github.io/hensite',
   author: 'Henry Davis',
 
   // open graph metadata (optional)
