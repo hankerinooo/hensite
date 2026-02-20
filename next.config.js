@@ -9,8 +9,14 @@ const withBundleAnalyzer = bundleAnalyzer({
 })
 
 export default withBundleAnalyzer({
+  // Static export for GitHub Pages hosting
+  output: 'export',
+
   staticPageGenerationTimeout: 300,
+
   images: {
+    // Required for static export — Next.js image optimization needs a server
+    unoptimized: true,
     remotePatterns: [
       { protocol: 'https', hostname: 'www.notion.so' },
       { protocol: 'https', hostname: 'notion.so' },
@@ -19,7 +25,6 @@ export default withBundleAnalyzer({
       { protocol: 'https', hostname: 'pbs.twimg.com' },
       { protocol: 'https', hostname: 's3.us-west-2.amazonaws.com' }
     ],
-    formats: ['image/avif', 'image/webp'],
     dangerouslyAllowSVG: true,
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;"
   },
