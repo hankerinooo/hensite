@@ -47,6 +47,10 @@ jobs:
         # env:
         #   NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
 
+      - name: Add .nojekyll
+        # Prevents GitHub Pages from ignoring the _next/ folder (JS/CSS assets)
+        run: touch out/.nojekyll
+
       - name: Upload build output
         uses: actions/upload-pages-artifact@v3
         with:
