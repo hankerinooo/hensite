@@ -2,6 +2,7 @@ import { siteConfig } from './lib/site-config'
 
 export default siteConfig({
   // the site's root Notion page (required)
+  // Replace this with your own Notion page ID
   rootNotionPageId: '7875426197cf461698809def95960ebf',
 
   // if you want to restrict pages to a single notion workspace (optional)
@@ -9,20 +10,21 @@ export default siteConfig({
   rootNotionSpaceId: null,
 
   // basic site info (required)
-  name: 'Next.js Notion Starter Kit',
-  domain: 'nextjs-notion-starter-kit.transitivebullsh.it',
-  author: 'Travis Fischer',
+  // ✏️ Update these with your own details
+  name: 'Your Name — UX Designer',
+  domain: 'yourportfolio.com',
+  author: 'Your Name',
 
   // open graph metadata (optional)
-  description: 'Example Next.js Notion Starter Kit Site',
+  description: 'UX Designer crafting thoughtful, human-centered digital experiences.',
 
-  // social usernames (optional)
-  twitter: 'transitive_bs',
-  github: 'transitive-bullshit',
-  linkedin: 'fisch2',
-  // mastodon: '#', // optional mastodon profile URL, provides link verification
-  // newsletter: '#', // optional newsletter URL
-  // youtube: '#', // optional youtube channel name or `channel/UCGbXXXXXXXXXXXXXXXXXXXXXX`
+  // social usernames / URLs (optional — remove any you don't use)
+  // twitter: 'yourhandle',
+  // github: 'yourusername',
+  // linkedin: 'yourlinkedinslug',
+  // dribbble: 'yourhandle',
+  // newsletter: 'https://yournewsletter.com',
+  // youtube: 'yourchannel',
 
   // default notion icon and cover images for site-wide consistency (optional)
   // page-specific values will override these site-wide defaults
@@ -43,8 +45,8 @@ export default siteConfig({
   // example:
   //
   // pageUrlOverrides: {
-  //   '/foo': '067dd719a912471ea9a3ac10710e7fdf',
-  //   '/bar': '0be6efce9daf42688f65c76b89f8eb27'
+  //   '/about': '067dd719a912471ea9a3ac10710e7fdf',
+  //   '/contact': '0be6efce9daf42688f65c76b89f8eb27'
   // }
   pageUrlOverrides: null,
 

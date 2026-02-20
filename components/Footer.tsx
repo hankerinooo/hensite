@@ -1,3 +1,4 @@
+import { FaDribbble } from '@react-icons/all-files/fa/FaDribbble'
 import { FaEnvelopeOpenText } from '@react-icons/all-files/fa/FaEnvelopeOpenText'
 import { FaGithub } from '@react-icons/all-files/fa/FaGithub'
 import { FaLinkedin } from '@react-icons/all-files/fa/FaLinkedin'
@@ -110,6 +111,18 @@ export function FooterImpl() {
             rel='noopener noreferrer'
           >
             <FaLinkedin />
+          </a>
+        )}
+
+        {config.dribbble && (
+          <a
+            className={styles.dribbble}
+            href={`https://dribbble.com/${config.dribbble}`}
+            title={`Dribbble @${config.dribbble}`}
+            target='_blank'
+            rel='noopener noreferrer'
+          >
+            <FaDribbble />
           </a>
         )}
 
